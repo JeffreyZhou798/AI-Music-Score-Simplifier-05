@@ -533,6 +533,17 @@ The UI shows the stage and code, plus the detail message, in the error notificat
 **Last updated**: 2026-12-14  
 **License**: MIT
 
+## ⚠️ Copyright Notice
+
+© 2025 Jeffrey Zhou. All rights reserved.
+
+This repository and its contents are protected by copyright law.  
+No part of this project may be copied, reproduced, modified, or distributed without prior written permission from the author.
+
+Commercial use is strictly prohibited.
+
+*Built with ❤️ for music education*
+
 ---
 
 <a id="中文"></a>
@@ -1059,3 +1070,14 @@ python app.py
 **文档版本**：v2.1  
 **最后更新**：2026-12-14  
 **许可**：MIT
+
+## ⚠️ Copyright Notice
+
+© 2025 Jeffrey Zhou. All rights reserved.
+
+This repository and its contents are protected by copyright law.  
+No part of this project may be copied, reproduced, modified, or distributed without prior written permission from the author.
+
+Commercial use is strictly prohibited.
+
+*Built with ❤️ for music education*
