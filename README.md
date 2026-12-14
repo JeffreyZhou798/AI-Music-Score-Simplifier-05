@@ -535,7 +535,7 @@ The UI shows the stage and code, plus the detail message, in the error notificat
 
 ## ⚠️ Copyright Notice
 
-© 2025 Jeffrey Zhou. All rights reserved.
+© 2026 Jeffrey Zhou. All rights reserved.
 
 This repository and its contents are protected by copyright law.  
 No part of this project may be copied, reproduced, modified, or distributed without prior written permission from the author.
@@ -1073,7 +1073,7 @@ python app.py
 
 ## ⚠️ Copyright Notice
 
-© 2025 Jeffrey Zhou. All rights reserved.
+© 2026 Jeffrey Zhou. All rights reserved.
 
 This repository and its contents are protected by copyright law.  
 No part of this project may be copied, reproduced, modified, or distributed without prior written permission from the author.
